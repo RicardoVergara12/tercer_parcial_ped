@@ -1,0 +1,33 @@
+Parte II: 
+
+Recorridos del arbol:
+
+Preorden:
+
+500, 100, 20, 5, 300, 200, 400, 1500, 1000, 600, 2500
+
+Inorden:
+
+5, 20, 100, 200, 300, 400, 500, 600, 1000, 1500, 2500
+
+Posorden: 
+
+5, 20, 200, 400, 300, 100, 600, 1000, 2500, 1500, 500
+
+justificacion parte IV:
+
+¿Por qué el primer árbol presenta una complejidad de búsqueda O(n)?
+
+//El primer arbol presenta una complejidad de búsqueda O(n) porque los valores se insertan de forma  ascendente, provocando que cada nuevo elemento se coloque como hijo derecho del anterior nodo,
+
+esto genera un árbol desbalanceado.
+
+¿Por qué la segunda estructura permite realizar búsquedas más eficientes?
+
+//La segunda estructura permite realizar busquedas mas eficientes porque los valores se insertaron en un orden que genera un arbol balanceado.
+
+Al distribuir los elementos entre los subarboles izquierdo y derecho, se reduce la cantidad de nodos que deben recorrerse durante una busqueda.
+
+La complejidad de la busqueda pasa a ser:
+
+O(log(n))
